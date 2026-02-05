@@ -5,8 +5,8 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Amanda Tacielly 3B</Text>
-      <Text>Pedro Henrique 3B</Text>
+      <Text>Amanda Tacielly Terceiro B</Text>
+      <Text>Pedro Henrique Terceiro B</Text>
       <StatusBar style="auto" />
     </View>
   );
